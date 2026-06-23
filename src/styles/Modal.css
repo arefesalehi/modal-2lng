@@ -1,0 +1,67 @@
+.shadow-specific {
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  @apply shadow-specific bg-oceanBreeze-400 bg-opacity-[0.3]
+}
+
+.modal-content {
+  position: relative;
+  padding:0px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  @apply shadow-specific
+}
+
+/* Modal Content (Image) */
+.modal-content {
+  margin: auto;
+  display: block;
+  width: 90%;
+  max-width: 1000px;
+  
+}
+
+@media only screen and (max-width: 700px) {
+  .modal-content {
+    width: 80%;
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: all .3s ease-out;
+  @apply inline-flex z-10 items-center bg-transparent hover:bg-gray-200 dark:hover:bg-gray-50 ml-auto p-1.5 rounded-lg w-7 h-7 text-white hover:text-gray-900 dark:hover:text-white;
+}
+
+.modal-close-right {
+  position: absolute;
+  top: 10px;
+  margin-right: 95%;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: all .3s ease-out;
+  @apply inline-flex z-10 items-center bg-transparent hover:bg-gray-200 dark:hover:bg-gray-50 ml-auto p-1.5 rounded-lg w-7 h-7 text-white hover:text-gray-900 dark:hover:text-white;
+}
+
+.modal-close:hover {
+  transform: scale(1.2);
+}

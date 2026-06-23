@@ -1,0 +1,8 @@
+{
+  "add": "Add",
+  "cancel": "Cancel",
+  "modal": {
+    "addSiteTitle": "Add New Site",
+    "addSiteDescription": "Access your existing Site, Single stand-alone camera or encoder"
+  }
+}
